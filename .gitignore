@@ -1,0 +1,14 @@
+node_modules/
+dist/
+client/dist/
+server/dist/
+.env
+data/
+*.db
+*.db-wal
+*.db-shm
+.DS_Store
+
+# Push manually with 'gh auth refresh -s workflow' if desired
+.github/workflows/
+
